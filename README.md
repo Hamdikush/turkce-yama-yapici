@@ -1,4 +1,4 @@
-# oyun-turkcelestirme
+# Türkçe Yama Yapıcı
 
 Bilgisayarındaki bir oyuna Türkçe altyazı ve menü yaması yapan yapay zekâ skill'i. Oyunu seçersin; metni bulma, çevirme, denetleme ve kurma işini Claude yürütür, oyun içindeki kontrolü birlikte yaparsınız.
 
@@ -27,7 +27,7 @@ Ses dublajı ve resimlerin içindeki yazılar kapsam dışıdır.
 ## Kurulum
 
 ```
-git clone https://github.com/Hamdikush/oyun-turkcelestirme ~/.claude/skills/oyun-turkcelestirme
+git clone https://github.com/Hamdikush/turkce-yama-yapici ~/.claude/skills/turkce-yama-yapici
 ```
 
 Python 3.8+ gerekir, başka paket gerekmez. Sonra Claude Code'a yaz: **"Şu oyunu Türkçe yap: ..."**

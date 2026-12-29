@@ -1,9 +1,9 @@
 ---
-name: oyun-turkcelestirme
+name: turkce-yama-yapici
 description: Bilgisayarda kurulu bir oyuna Türkçe altyazı ve arayüz yaması yapar. Oyunun motorunu bulur, metni çıkarır, çevirir, Türkçe harfleri ve oyun kodlarını denetler, yedek alarak kurar ve geri alabilir. Kullanıcı "şu oyunu Türkçe yap", "Türkçe yama yap", "oyuna Türkçe altyazı ekle", "oyunu Türkçeleştir" dediğinde ya da yarım kalmış bir oyun çevirisini sürdürmek istediğinde kullan. Tek oyunculu, kullanıcının sahip olduğu oyunlar içindir. Kullanıcının kendi geliştirdiği oyuna dil desteği eklemek için değildir.
 ---
 
-# Oyun Türkçeleştirme
+# Türkçe Yama Yapıcı
 
 `BETIK` bu dosyanın yanındaki `scripts` klasörü, `IS` ise bu oyunun çalışma klasörüdür. Python 3.8+ yeter, paket gerekmez. `IS` oyun klasörünün dışında ve kalıcı bir yerde olsun (örneğin `Belgeler/<Oyun>_TR`): yedekler ve geri alma kaydı oradadır.
 
