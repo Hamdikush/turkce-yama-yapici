@@ -1,0 +1,11 @@
+{
+  "oyun": "Örnek Oyun",
+  "oyun_klasoru": "C:/Program Files (x86)/Steam/steamapps/common/Ornek Oyun",
+  "motor": "rpgmaker",
+  "dosyalar": [
+    {"desen": "www/data/*.json", "bicim": "rpgmaker"}
+  ],
+  "kodlar": [],
+  "sozluk": {"potion": "iksir", "guild": "lonca"},
+  "ozel_adlar": ["Mira"]
+}

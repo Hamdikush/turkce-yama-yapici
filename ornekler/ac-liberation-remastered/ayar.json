@@ -1,0 +1,19 @@
+{
+ "oyun": "Assassin's Creed Liberation Remastered",
+ "oyun_klasoru": "<oyunlar>/Assassin's Creed III Remastered/ACL",
+ "kaynak_klasoru": "<calisma klasoru>/kaynak",
+ "motor": "anvil",
+ "dosyalar": [
+  {
+   "desen": "*.pak",
+   "bicim": "ozel:cozucu.py"
+  }
+ ],
+ "kodlar": [
+  "%(?:portname|goodname|shipname)\\d",
+  "%(?:SenderName|ItemName)",
+  "\\[(?:@.|Circle|Cross|Square|Triangle|CircleMenu|CrossMenu|[LR][123S]|(?:Left|Right)AnalogStick|LeftStickLeftRight|Start|Select|D[Pp]ad\\w*|ICON|FR|SP)\\]"
+ ],
+ "sozluk": {},
+ "ozel_adlar": []
+}
