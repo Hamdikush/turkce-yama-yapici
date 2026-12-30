@@ -27,7 +27,7 @@ Ses dublajı ve resimlerin içindeki yazılar kapsam dışıdır.
 ## Kurulum
 
 ```
-git clone https://github.com/Hamdikush/turkce-yama-yapici ~/.claude/skills/turkce-yama-yapici
+git clone https://github.com/Hamdikush/turkce-yama-yapici "$HOME/.claude/skills/turkce-yama-yapici"
 ```
 
 Python 3.8+ gerekir, başka paket gerekmez. Sonra Claude Code'a yaz: **"Şu oyunu Türkçe yap: ..."**
